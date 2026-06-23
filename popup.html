@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Speed Controller</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="card">
+      <header class="header">
+        <img class="logo" src="icons/icon48.png" alt="" />
+        <div class="titles">
+          <h1 class="title">Speed Controller</h1>
+          <p class="subtitle">Velocidad multimedia</p>
+        </div>
+      </header>
+
+      <div class="readout">
+        <span id="speed" class="speed">1×</span>
+        <span class="readout-label">velocidad actual</span>
+      </div>
+
+      <div class="controls">
+        <button id="dec" class="btn btn-round" type="button" title="Ralentizar (−0.25)" aria-label="Ralentizar">
+          <span aria-hidden="true">−</span>
+        </button>
+        <button id="reset" class="btn btn-reset" type="button" title="Restablecer a 1×">
+          Reset
+        </button>
+        <button id="inc" class="btn btn-round" type="button" title="Acelerar (+0.25)" aria-label="Acelerar">
+          <span aria-hidden="true">+</span>
+        </button>
+      </div>
+
+      <div class="presets" id="presets">
+        <button class="chip" type="button" data-speed="0.5">0.5×</button>
+        <button class="chip" type="button" data-speed="1">1×</button>
+        <button class="chip" type="button" data-speed="1.5">1.5×</button>
+        <button class="chip" type="button" data-speed="2">2×</button>
+        <button class="chip" type="button" data-speed="3">3×</button>
+      </div>
+
+      <p class="hint">
+        Atajos en la página: <b>D</b> acelerar · <b>S</b> ralentizar · <b>R</b> reset
+      </p>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

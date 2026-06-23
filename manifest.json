@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Speed Controller — Velocidad multimedia",
+  "version": "1.0.0",
+  "description": "Aumenta o disminuye la velocidad de cualquier video o audio HTML5 con atajos de teclado (D / S / R).",
+  "permissions": ["storage"],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Speed Controller — velocidad",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_start",
+      "js": ["content.js"],
+      "css": ["content.css"]
+    }
+  ]
+}
